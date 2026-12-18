@@ -161,7 +161,7 @@ namespace Gameplay
         public void SetActiveScene(SceneKey sceneKey)
         {
             var levelIndex = _levels[sceneKey];
-            SceneManager.SetActiveScene(SceneManager.GetSceneAt(levelIndex));
+            SceneManager.SetActiveScene(SceneManager.GetSceneByBuildIndex(levelIndex));
         }
     }
 }
