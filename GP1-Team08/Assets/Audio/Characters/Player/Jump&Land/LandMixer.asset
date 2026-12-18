@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1233149941 &-2352730859661320604
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Land_0036_{-2352730859661320604}
+  m_AudioClip: {fileID: 8300000, guid: 63c58f7cce8b0264ea1f34ddce0e24db, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-1345667305071858451
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Land_0037_{-1345667305071858451}
+  m_AudioClip: {fileID: 8300000, guid: e16705dbfe94d2345af55508d77e2be3, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &4737672018908157125
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Land_0040_{4737672018908157125}
+  m_AudioClip: {fileID: 8300000, guid: e5d51b056768c7541af42967569746a8, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1307931743 &6418180475301049370
+AudioRandomContainer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: LandMixer
+  m_Volume: 0
+  m_Pitch: 0
+  m_AutomaticTriggerTime: 0
+  m_LoopCount: 1
+  m_VolumeRandomizationRange: {x: -1.5, y: 0}
+  m_PitchRandomizationRange: {x: -50, y: 50}
+  m_AutomaticTriggerTimeRandomizationRange: {x: 0, y: 0}
+  m_LoopCountRandomizationRange: {x: 0, y: 0}
+  m_Elements:
+  - {fileID: -2352730859661320604}
+  - {fileID: -1345667305071858451}
+  - {fileID: 8194993651509876242}
+  - {fileID: 8720537415985228745}
+  - {fileID: 4737672018908157125}
+  m_AvoidRepeatingLast: 2
+  m_PlaybackMode: 2
+  m_TriggerMode: 0
+  m_AutomaticTriggerMode: 1
+  m_LoopMode: 1
+  m_VolumeRandomizationEnabled: 1
+  m_PitchRandomizationEnabled: 1
+  m_AutomaticTriggerTimeRandomizationEnabled: 0
+  m_LoopCountRandomizationEnabled: 0
+--- !u!1233149941 &8194993651509876242
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Land_0038_{8194993651509876242}
+  m_AudioClip: {fileID: 8300000, guid: 6641b22201aa41c4188ea6c0f84c1d98, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &8720537415985228745
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Land_0039_{8720537415985228745}
+  m_AudioClip: {fileID: 8300000, guid: b75eb5cf20b8eb34db237bab109113d3, type: 3}
+  m_Volume: 0
+  m_Enabled: 1

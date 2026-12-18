@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db8ded87309df294c9982eb10a1b057f, type: 3}
+  m_Name: Football
+  m_EditorClassIdentifier: Assembly-CSharp::RegularBall
+  <BallTex>k__BackingField: {fileID: 2800000, guid: 32cd5c94683e5ca40a83ce09410fef41, type: 3}
+  <HitGracePeriod>k__BackingField: 0.25
+  <BodyGracePeriod>k__BackingField: 0.25
+  <Radius>k__BackingField: 0.5
+  <PassMultiplier>k__BackingField: 0.1
+  <IsVertical>k__BackingField: 1
+  _maxSpeedX: 15
+  _impactX: 10
+  _baseX: 5
+  _impactY: 6
+  _minY: 5
+  _maxY: 15
+  _smoothTime: 0.2
+  _gravity: 20
+  _rangeMax: 2
+  _bounciness: 0.9
+  _XtoYCritRatio: 0.3
+  _critCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.734633
+      value: 3.3480809
+      inSlope: 7.4718013
+      outSlope: 7.4718013
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.607309
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: -46.089497
+      outSlope: -46.089497
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.05877875
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _initialSpeed: {x: 10, y: 2}

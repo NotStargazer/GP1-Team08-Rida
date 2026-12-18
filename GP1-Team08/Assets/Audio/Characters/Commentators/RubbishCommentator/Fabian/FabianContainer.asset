@@ -1,0 +1,203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1233149941 &-9149623187662995228
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-25_{-9149623187662995228}
+  m_AudioClip: {fileID: 8300000, guid: 61099640c4efd8846ac49bb47bffff9c, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-7437869958352151895
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-12_{-7437869958352151895}
+  m_AudioClip: {fileID: 8300000, guid: 74360ac90f453574388daab035209461, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-6656640737339982786
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-18_{-6656640737339982786}
+  m_AudioClip: {fileID: 8300000, guid: 9420a340380c9684b8ca5c822e48c425, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-6273111854925870810
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-10_{-6273111854925870810}
+  m_AudioClip: {fileID: 8300000, guid: 9000e962990b67e45962c170045ea06c, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-3301820749903613475
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-09_{-3301820749903613475}
+  m_AudioClip: {fileID: 8300000, guid: fe9a06e6e9f51c44ca5ff4df5131320d, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-2929239870431961457
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-23_{-2929239870431961457}
+  m_AudioClip: {fileID: 8300000, guid: 95ccfbbd62989dd4bb7865f12d823fc7, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-2751945866680883235
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-21_{-2751945866680883235}
+  m_AudioClip: {fileID: 8300000, guid: 41fcd55821e54d945b4786f177958a48, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-1209584510819481944
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-15_{-1209584510819481944}
+  m_AudioClip: {fileID: 8300000, guid: 521a0d91677aa544280791aa00258134, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-485195716032903340
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-22_{-485195716032903340}
+  m_AudioClip: {fileID: 8300000, guid: d6108ad9615427c4d8450d2d3e4db779, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &1955315506014086606
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-26_{1955315506014086606}
+  m_AudioClip: {fileID: 8300000, guid: c3383319a03727d45a85d7f88882134a, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &2317347018691478529
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-20_{2317347018691478529}
+  m_AudioClip: {fileID: 8300000, guid: a52f8d09912b38f4ab4dd3b33ad1d63a, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &2666528207798817338
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-19_{2666528207798817338}
+  m_AudioClip: {fileID: 8300000, guid: 4fc6a4a8c25be3448a8c1299d6b30a17, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &2872587219008773416
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-11_{2872587219008773416}
+  m_AudioClip: {fileID: 8300000, guid: 984243bf84fd8e545ba28dd6c2ff6b32, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &3774720029166809549
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-02_{3774720029166809549}
+  m_AudioClip: {fileID: 8300000, guid: c06adb3250c015f4788a19b0965759eb, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1307931743 &6418180475301049370
+AudioRandomContainer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FabianContainer
+  m_Volume: 0
+  m_Pitch: 0
+  m_AutomaticTriggerTime: 0
+  m_LoopCount: 1
+  m_VolumeRandomizationRange: {x: 0, y: 20}
+  m_PitchRandomizationRange: {x: 0, y: 0}
+  m_AutomaticTriggerTimeRandomizationRange: {x: 0, y: 0}
+  m_LoopCountRandomizationRange: {x: 0, y: 0}
+  m_Elements:
+  - {fileID: 3774720029166809549}
+  - {fileID: -3301820749903613475}
+  - {fileID: -6273111854925870810}
+  - {fileID: 2872587219008773416}
+  - {fileID: -7437869958352151895}
+  - {fileID: 6551912644589904629}
+  - {fileID: 6685546017657345957}
+  - {fileID: -1209584510819481944}
+  - {fileID: -6656640737339982786}
+  - {fileID: 2666528207798817338}
+  - {fileID: 2317347018691478529}
+  - {fileID: -2751945866680883235}
+  - {fileID: -485195716032903340}
+  - {fileID: -2929239870431961457}
+  - {fileID: -9149623187662995228}
+  - {fileID: 1955315506014086606}
+  m_AvoidRepeatingLast: 0
+  m_PlaybackMode: 2
+  m_TriggerMode: 0
+  m_AutomaticTriggerMode: 1
+  m_LoopMode: 2
+  m_VolumeRandomizationEnabled: 1
+  m_PitchRandomizationEnabled: 0
+  m_AutomaticTriggerTimeRandomizationEnabled: 0
+  m_LoopCountRandomizationEnabled: 0
+--- !u!1233149941 &6551912644589904629
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-13_{6551912644589904629}
+  m_AudioClip: {fileID: 8300000, guid: cd7e76470ccbfd44ca8f5bf98c8b7caa, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &6685546017657345957
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Voice-14_{6685546017657345957}
+  m_AudioClip: {fileID: 8300000, guid: d2df0d52445b3164f8cb12aa99c80e11, type: 3}
+  m_Volume: 0
+  m_Enabled: 1

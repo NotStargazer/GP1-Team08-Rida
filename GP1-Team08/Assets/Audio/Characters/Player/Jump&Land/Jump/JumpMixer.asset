@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1233149941 &-7397366046200312235
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: se_spocln#80 (se_spocln_start_bla)_{-7397366046200312235}
+  m_AudioClip: {fileID: 8300000, guid: 029c4aaf053f512478be8f8f7acb097b, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-2502450168562395137
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: se_spocln#83 (se_spocln_start_don)_{-2502450168562395137}
+  m_AudioClip: {fileID: 8300000, guid: 7c155f9cbdc48d443b96a43f4315bb2d, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &1119799606927514485
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: se_spocln#82 (se_spocln_jump; se_spocln_start_vec)_{1119799606927514485}
+  m_AudioClip: {fileID: 8300000, guid: 54d9416d5f2a6dd449a9d8a3839c0727, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &4841258211117455184
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: se_spocln#84 (se_spocln_start_sha; se_spocln_start_vec)_{4841258211117455184}
+  m_AudioClip: {fileID: 8300000, guid: 5064c5bf6a4dbf1459110c1b5090ce62, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1307931743 &6418180475301049370
+AudioRandomContainer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: JumpMixer
+  m_Volume: 0
+  m_Pitch: 0
+  m_AutomaticTriggerTime: 0
+  m_LoopCount: 1
+  m_VolumeRandomizationRange: {x: -1.5, y: 0}
+  m_PitchRandomizationRange: {x: -50, y: 50}
+  m_AutomaticTriggerTimeRandomizationRange: {x: 0, y: 0}
+  m_LoopCountRandomizationRange: {x: 0, y: 0}
+  m_Elements:
+  - {fileID: -7397366046200312235}
+  - {fileID: 6847053181560223957}
+  - {fileID: 1119799606927514485}
+  - {fileID: -2502450168562395137}
+  - {fileID: 4841258211117455184}
+  m_AvoidRepeatingLast: 0
+  m_PlaybackMode: 0
+  m_TriggerMode: 0
+  m_AutomaticTriggerMode: 1
+  m_LoopMode: 2
+  m_VolumeRandomizationEnabled: 1
+  m_PitchRandomizationEnabled: 1
+  m_AutomaticTriggerTimeRandomizationEnabled: 0
+  m_LoopCountRandomizationEnabled: 0
+--- !u!1233149941 &6847053181560223957
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: se_spocln#81 (se_spocln_start_yos)_{6847053181560223957}
+  m_AudioClip: {fileID: 8300000, guid: 89341cf342bf05a4b937c310e08966ce, type: 3}
+  m_Volume: 0
+  m_Enabled: 1

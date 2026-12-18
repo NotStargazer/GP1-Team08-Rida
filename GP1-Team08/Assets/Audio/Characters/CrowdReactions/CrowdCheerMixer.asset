@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1233149941 &-7018661690084416582
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sample_0066_{-7018661690084416582}
+  m_AudioClip: {fileID: 8300000, guid: 40f244e3b81c60f40a1c036be6b62636, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-4346202444003044438
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sample_0065_{-4346202444003044438}
+  m_AudioClip: {fileID: 8300000, guid: d1daa4ad27005cf49b1724ddb79f41d3, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-3575445557897781651
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sample_0069_{-3575445557897781651}
+  m_AudioClip: {fileID: 8300000, guid: c957fea913aa22745955e81834a06e76, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-2261760100998805497
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sample_0067_{-2261760100998805497}
+  m_AudioClip: {fileID: 8300000, guid: 9f967a65f7252234dac51f1e2f23c8ea, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &1293355450958331973
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sample_0068_{1293355450958331973}
+  m_AudioClip: {fileID: 8300000, guid: c686d25dcb1885949bedd616b287bfc2, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &4695330874391311249
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sample_0070_{4695330874391311249}
+  m_AudioClip: {fileID: 8300000, guid: d58094cf34ca943459303a6d768e7d10, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1307931743 &6418180475301049370
+AudioRandomContainer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: CrowdCheerMixer
+  m_Volume: 0
+  m_Pitch: 0
+  m_AutomaticTriggerTime: 0
+  m_LoopCount: 1
+  m_VolumeRandomizationRange: {x: -1.5, y: 0}
+  m_PitchRandomizationRange: {x: -50, y: 50}
+  m_AutomaticTriggerTimeRandomizationRange: {x: 0, y: 0}
+  m_LoopCountRandomizationRange: {x: 0, y: 0}
+  m_Elements:
+  - {fileID: -4346202444003044438}
+  - {fileID: -7018661690084416582}
+  - {fileID: -2261760100998805497}
+  - {fileID: 1293355450958331973}
+  - {fileID: -3575445557897781651}
+  - {fileID: 4695330874391311249}
+  m_AvoidRepeatingLast: 2
+  m_PlaybackMode: 2
+  m_TriggerMode: 0
+  m_AutomaticTriggerMode: 1
+  m_LoopMode: 2
+  m_VolumeRandomizationEnabled: 1
+  m_PitchRandomizationEnabled: 1
+  m_AutomaticTriggerTimeRandomizationEnabled: 0
+  m_LoopCountRandomizationEnabled: 0
