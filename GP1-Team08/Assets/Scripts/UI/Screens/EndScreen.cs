@@ -31,6 +31,7 @@ namespace UI.Screens
             {
                 _loading = true;
                 _root.CloseScreen(SceneKey.EndScreen);
+                _root.StopSession();
                 _root.ReloadLevel(() =>
                 {
                     _root.StartSession();
